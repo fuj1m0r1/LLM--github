@@ -1,2 +1,2 @@
-# LLM--github
+# LLM-github
 LLM用リポジトリ
